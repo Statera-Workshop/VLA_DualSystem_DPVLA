@@ -1,0 +1,32 @@
+{
+  "model": "va_dpvla_s781",
+  "group": "VLA",
+  "stage": "S-train",
+  "metric": "success_rate",
+  "value": 0.004999999888241291,
+  "baseline": 0.16500000655651093,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.365
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-01 05:30:25",
+  "extra": {
+    "trained_params": 18783485,
+    "base": "SmolVLM-256M-Instruct (first 12 language layers, frozen) + flow-matching expert",
+    "light_reimplementation": true,
+    "seed": 781,
+    "bs": 32,
+    "demos": 6000,
+    "simple_reference": 0.16500000655651093,
+    "train_min": 15.0,
+    "peak_vram_gb": 2.66,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.5028821774279387,
+  "last10_loss": 0.3647794943949927,
+  "steps": 23727,
+  "gpu_h": 0.266,
+  "end": "2027-01-01 05:46:23"
+}
