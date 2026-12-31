@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "va_dpvla_model.pth",
+      "run": "va_dpvla",
+      "sha256": "a2c69fb370422c43bd5d1057cea120751422e54a2015335034d7e3c23aadfaf9",
+      "mb": 75.2
+    }
+  ]
+}
