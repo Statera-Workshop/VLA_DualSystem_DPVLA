@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| DP-VLA | `control.action_policy` | supervised (imitation) | from_scratch action expert on a frozen public VLM, S budget | fail(below_min) | 0.160 | 0 / 5 |
+| DP-VLA | `control.action_policy` | supervised (imitation) | from_scratch action expert on a frozen public VLM, S budget | fail(below_min) | 0.160 | 0 / 6 |
 
 ## Method
 
@@ -31,8 +31,9 @@ Value: closed-loop success rate (right block released on the right plate within 
 | 779 | `va_dpvla_s779` | 0.125 | 0.165 | 0.365 | 0.522 -> 0.029 | fail(below_min) |
 | 780 | `va_dpvla_s780` | 0.130 | 0.165 | 0.365 | 0.505 -> 0.058 | fail(below_min) |
 | 781 | `va_dpvla_s781` | 0.005 | 0.165 | 0.365 | 0.503 -> 0.365 | fail(below_min) |
+| 782 | `va_dpvla_s782` | 0.165 | 0.165 | 0.365 | 0.511 -> 0.040 | fail(below_min) |
 
-All 5 finished seeds: mean 0.114, range 0.005 - 0.160 (failed runs included).
+All 6 finished seeds: mean 0.122, range 0.005 - 0.165 (failed runs included).
 
 ![training loss](curve.png)
 
@@ -61,6 +62,7 @@ One synthetic task with simple graphics and idealised gripping. This says nothin
 - seed 779 (`va_dpvla_s779`): fail(below_min) - 0.125 < 0.365
 - seed 780 (`va_dpvla_s780`): fail(below_min) - 0.12999999523162842 < 0.365
 - seed 781 (`va_dpvla_s781`): fail(below_min) - 0.004999999888241291 < 0.365
+- seed 782 (`va_dpvla_s782`): fail(below_min) - 0.16499999165534973 < 0.365
 
 If you can make it pass on the same data and budget, please open an Issue or a Pull Request with your change and the resulting `results/<run>/` files.
 
