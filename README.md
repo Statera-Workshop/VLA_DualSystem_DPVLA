@@ -50,7 +50,7 @@ All 5 finished seeds: mean 0.114, range 0.005 - 0.160 (failed runs included).
 
 </details>
 
-One synthetic task with simple graphics and idealised gripping. This says nothing about LIBERO, SimplerEnv or real robots, and speed-ups claimed in the paper were not measured.
+One synthetic task with simple graphics and idealised gripping. This says nothing about LIBERO, SimplerEnv or real robots, and speed-ups claimed in the paper were not measured. Cause of the failure, checked on the stored model: over-fitting. The action error is 0.030 on training frames and 0.279 on new scenes, where the arm grasps the instructed block in 33 % of the cases (one of three). The small image network of the fast system is trained from scratch on 6,000 frames.
 
 ## Known failures - challengers welcome
 
